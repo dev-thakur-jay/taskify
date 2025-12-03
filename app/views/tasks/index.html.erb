@@ -1,0 +1,11 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Tasks</h1>
+
+<div id="tasks">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+    <% @tasks.each do |task| %>
+      <%= render task %>
+    <% end %>
+  </div>
+</div>
